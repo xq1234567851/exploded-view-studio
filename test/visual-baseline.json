@@ -1,0 +1,15 @@
+[
+  { "name": "vr-coaxial-solid", "url": "http://127.0.0.1:4173/", "explode": 0, "width": 1280, "height": 720, "settleMs": 12000, "dwellMs": 4000 },
+  { "name": "vr-coaxial-exploded", "url": "http://127.0.0.1:4173/", "explode": 1, "width": 1280, "height": 720, "settleMs": 12000, "dwellMs": 5000 },
+  { "name": "vr-motherboard-solid", "url": "http://127.0.0.1:4173/motherboard.html", "explode": 0, "width": 1280, "height": 720, "settleMs": 12000, "dwellMs": 4000 },
+  { "name": "vr-motherboard-exploded", "url": "http://127.0.0.1:4173/motherboard.html", "explode": 1, "width": 1280, "height": 720, "settleMs": 12000, "dwellMs": 5000 },
+  { "name": "vr-waterpump-solid", "url": "http://127.0.0.1:4173/water-pump.html", "explode": 0, "width": 1280, "height": 720, "settleMs": 12000, "dwellMs": 4000 },
+  { "name": "vr-waterpump-exploded", "url": "http://127.0.0.1:4173/water-pump.html", "explode": 1, "width": 1280, "height": 720, "settleMs": 12000, "dwellMs": 5000 },
+  { "name": "vr-waterpump-section", "url": "http://127.0.0.1:4173/water-pump.html", "explode": 0.3, "section": 2, "width": 1280, "height": 720, "settleMs": 12000, "dwellMs": 5000 },
+  { "name": "vr-turbofan-solid", "url": "http://127.0.0.1:4173/turbofan.html", "explode": 0, "width": 1280, "height": 720, "settleMs": 12000, "dwellMs": 4000 },
+  { "name": "vr-turbofan-exploded", "url": "http://127.0.0.1:4173/turbofan.html", "explode": 1, "width": 1280, "height": 720, "settleMs": 12000, "dwellMs": 5000 },
+  { "name": "vr-turbofan-section", "url": "http://127.0.0.1:4173/turbofan.html", "explode": 0.3, "section": 2, "width": 1280, "height": 720, "settleMs": 12000, "dwellMs": 5000 },
+  { "name": "vr-tricycle-solid", "url": "http://127.0.0.1:4173/tricycle.html", "explode": 0, "width": 1280, "height": 720, "settleMs": 12000, "dwellMs": 4000 },
+  { "name": "vr-tricycle-exploded", "url": "http://127.0.0.1:4173/tricycle.html", "explode": 1, "width": 1280, "height": 720, "settleMs": 12000, "dwellMs": 5000 },
+  { "name": "vr-tricycle-section", "url": "http://127.0.0.1:4173/tricycle.html", "explode": 0.3, "section": 2, "width": 1280, "height": 720, "settleMs": 12000, "dwellMs": 5000 }
+]

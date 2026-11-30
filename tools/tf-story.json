@@ -1,0 +1,62 @@
+[
+  {
+    "id": "hero",
+    "kicker": "01 / 整机",
+    "title": "一台涡扇发动机，拆开看推力",
+    "body": "外涵冷空气产生大部分推力，核心机把空气压缩、点燃、向后喷出。滚动开始拆解。",
+    "explode": 0,
+    "section": 0,
+    "focus": null,
+    "fit": 1
+  },
+  {
+    "id": "fan",
+    "kicker": "02 / 进气与风扇",
+    "title": "22 片宽弦风扇叶片",
+    "body": "风扇由低压涡轮经低压轴驱动（N1）。大部分空气走外涵，直接产生推力。",
+    "explode": 0.25,
+    "section": 0,
+    "focus": "Part_Fan",
+    "fit": 0.8
+  },
+  {
+    "id": "compress",
+    "kicker": "03 / 压缩",
+    "title": "增压级 + 高压压气机",
+    "body": "空气逐级被压缩。高压压气机由高压涡轮驱动（N2），与 N1 反向、2.4 倍速。",
+    "explode": 0.45,
+    "section": 0,
+    "focus": "Part_HPC",
+    "fit": 0.8
+  },
+  {
+    "id": "combust",
+    "kicker": "04 / 燃烧",
+    "title": "环形燃烧室持续燃烧",
+    "body": "喷嘴供油，环形燃烧室持续燃烧；高压燃气向后推动涡轮。剖切看内部。",
+    "explode": 0.45,
+    "section": 2,
+    "focus": "Part_Combustor",
+    "fit": 0.8
+  },
+  {
+    "id": "turbine",
+    "kicker": "05 / 涡轮与排气",
+    "title": "两级涡轮提取能量",
+    "body": "高压涡轮带 N2、低压涡轮带 N1；内外涵喷管向后排出，产生推力。",
+    "explode": 0.6,
+    "section": 2,
+    "focus": "Part_LPT",
+    "fit": 0.85
+  },
+  {
+    "id": "full",
+    "kicker": "06 / 全拆解",
+    "title": "24 个维护簇沿轴线打开",
+    "body": "按工位顺序完全拆解。点击任意部件或编号聚焦细看；RESET 返回整机。",
+    "explode": 1,
+    "section": 0,
+    "focus": null,
+    "fit": 1
+  }
+]

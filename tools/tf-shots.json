@@ -1,0 +1,10 @@
+[
+  { "name": "tf-assembled", "url": "http://127.0.0.1:4173/turbofan.html", "explode": 0, "width": 1600, "height": 900, "settleMs": 7000, "dwellMs": 4000 },
+  { "name": "tf-exploded", "url": "http://127.0.0.1:4173/turbofan.html", "explode": 1, "width": 1600, "height": 900, "settleMs": 7000, "dwellMs": 4500 },
+  { "name": "tf-half", "url": "http://127.0.0.1:4173/turbofan.html", "explode": 0.5, "width": 1600, "height": 900, "settleMs": 7000, "dwellMs": 4000 },
+  { "name": "tf-section-run", "url": "http://127.0.0.1:4173/turbofan.html", "explode": 0, "section": 2, "run": true, "width": 1600, "height": 900, "settleMs": 7000, "dwellMs": 5000 },
+  { "name": "tf-ghost-run", "url": "http://127.0.0.1:4173/turbofan.html", "explode": 0, "section": 1, "run": true, "width": 1600, "height": 900, "settleMs": 7000, "dwellMs": 5000 },
+  { "name": "tf-solid-run", "url": "http://127.0.0.1:4173/turbofan.html", "explode": 0, "run": true, "width": 1600, "height": 900, "settleMs": 7000, "dwellMs": 5000 },
+  { "name": "tf-focus-fan", "url": "http://127.0.0.1:4173/turbofan.html", "explode": 1, "focus": 2, "zoom": 4, "width": 1600, "height": 900, "settleMs": 7000, "dwellMs": 4500 },
+  { "name": "tf-mobile", "url": "http://127.0.0.1:4173/turbofan.html", "explode": 0.6, "width": 390, "height": 844, "dpr": 3, "settleMs": 7000, "dwellMs": 4000 }
+]

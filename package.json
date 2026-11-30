@@ -1,0 +1,45 @@
+{
+  "name": "exploded-view-studio",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Interactive Three.js exploded-view viewer for procedurally built machines with solid-section cutaways, kinematic joints and click-to-focus inspection.",
+  "scripts": {
+    "dev": "node tools/serve.mjs",
+    "model:build": "node tools/build-model.mjs",
+    "model:optimize": "node tools/optimize-model.mjs",
+    "model:build:mb": "node tools/build-motherboard.mjs",
+    "model:optimize:mb": "node tools/optimize-model.mjs motherboard",
+    "model:build:wp": "node tools/build-water-pump.mjs",
+    "model:optimize:wp": "node tools/optimize-model.mjs water-pump",
+    "model:build:tf": "node tools/build-turbofan.mjs",
+    "model:optimize:tf": "node tools/optimize-model.mjs turbofan",
+    "model:build:et": "node tools/build-tricycle.mjs",
+    "model:optimize:et": "node tools/optimize-model.mjs tricycle",
+    "check": "node --check src/*.js && node --check tools/*.mjs && node --check test/*.test.mjs && python3 -m py_compile tools/bake_detail.py",
+    "test": "npm run check && node --test test/*.test.mjs",
+    "test:visual": "node tools/visual-regression.mjs"
+  },
+  "keywords": [
+    "threejs",
+    "exploded-view",
+    "cutaway",
+    "webgl",
+    "technical-visualization"
+  ],
+  "author": "xing",
+  "license": "MIT",
+  "dependencies": {
+    "postprocessing": "6.39.6",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@gltf-transform/cli": "4.5.1",
+    "esbuild": "0.28.2",
+    "pixelmatch": "8.0.0",
+    "pngjs": "7.0.0",
+    "realism-effects": "1.1.2",
+    "scrollama": "3.2.0",
+    "three-gpu-pathtracer": "0.0.28",
+    "three-mesh-bvh": "0.9.18"
+  }
+}

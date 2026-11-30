@@ -1,0 +1,7 @@
+[
+  { "name": "hero-exploded", "url": "http://127.0.0.1:4173/", "explode": 1, "width": 1600, "height": 900 },
+  { "name": "hero-assembled", "url": "http://127.0.0.1:4173/", "explode": 0, "width": 1600, "height": 900 },
+  { "name": "detail-half", "url": "http://127.0.0.1:4173/", "explode": 0.55, "width": 1600, "height": 900, "dpr": 1.5 },
+  { "name": "macro-gear", "url": "http://127.0.0.1:4173/", "explode": 1, "focus": 3, "zoom": 5, "width": 1600, "height": 900 },
+  { "name": "macro-shaft", "url": "http://127.0.0.1:4173/", "explode": 1, "focus": 9, "zoom": 6, "width": 1600, "height": 900 }
+]

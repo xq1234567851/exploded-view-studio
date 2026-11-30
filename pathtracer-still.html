@@ -1,0 +1,27 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Pathtracer still</title>
+<script type="importmap">
+{ "imports": {
+  "three": "./vendor/three.module.js",
+  "three/webgpu": "./vendor/three.webgpu.js",
+  "three/tsl": "./vendor/three.tsl.js",
+  "three/addons/": "./vendor/addons/",
+  "three/examples/jsm/": "./vendor/addons/",
+  "pathtracer": "./vendor/pathtracer-webgl.module.js"
+} }
+</script>
+<style>html,body{margin:0;height:100%;background:#07090c}canvas{width:100%;height:100%;display:block}</style>
+</head><body>
+<canvas id="c"></canvas>
+<script type="module">
+import { init } from './pathtracer-still.mjs';
+const TARGET = Number(new URLSearchParams(location.search).get('samples') || 512);
+window.__samples = 0; window.__ready = false; window.__error = null;
+init({
+  canvas: document.getElementById('c'),
+  glbUrl: './assets/turbofan.glb',
+  hdriUrl: './vendor/pbr/studio.hdr',
+  onProgress: (n) => { window.__samples = n; if (n >= TARGET) window.__ready = true; },
+}).catch((e) => { window.__error = String(e && e.message || e); });
+</script>
+</body></html>
